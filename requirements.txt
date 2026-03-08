@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+httpx
+tenacity
+pydantic
+python-dotenv
+rich
+sqlmodel
