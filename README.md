@@ -157,4 +157,4 @@ Only wallets that pass the safety check **and** meet the ROI threshold (≥1000%
 
 ## 📝 License
 
-This project is for personal use.
+This project is licensed under the [MIT License](LICENSE).
